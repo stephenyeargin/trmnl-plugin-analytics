@@ -1,6 +1,6 @@
 # TRMNL Analytics Plugin
 
-[![Build and Release](https://github.com/stephenyeargin/trmnl-plugin-analytics/actions/workflows/build.yml/badge.svg)](https://github.com/stephenyeargin/trmnl-plugin-analytics/actions/workflows/build.yml) [![TRMNL Recipe Connections](https://trmnl-badges.gohk.xyz/badge/connections?recipe=286220)](https://trmnl.com/recipes/286220)
+[![Build and Release](https://github.com/stephenyeargin/trmnl-plugin-analytics/actions/workflows/build.yml/badge.svg)](https://github.com/stephenyeargin/trmnl-plugin-analytics/actions/workflows/build.yml) [![TRMNL Recipe Connections](https://badges.trmnl.us/badge/connections?recipe=286220)](https://trmnl.com/recipes/286220)
 
 ![promo](assets/promo.png)
 
